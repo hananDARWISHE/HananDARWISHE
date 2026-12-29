@@ -86,6 +86,8 @@
 
 <p align="center">
   <img width="92%" alt="GeoPluviale IA Interface" src="https://github.com/user-attachments/assets/88b57f11-c879-4bfb-9eda-d70222bec483" />
+  <br />
+  <sub><i>Multi-criteria rainwater infiltration Web-GIS & automated LLM diagnostic reporting</i></sub>
 </p>
 
 ---
@@ -113,7 +115,35 @@
 
 ---
 
-### 5. 🧠 DadoORange — Personalized AI Student Support System (EdTech)
+### 5. 🎓 AI Course Generator & Google Earth Engine Learning Studio
+[![Live App](https://img.shields.io/badge/Live_Platform-Course_AI_Studio-7C3AED?style=flat-square&logo=render&logoColor=white)](https://course-ai-generation.onrender.com/)
+![Private Repo](https://img.shields.io/badge/Research_Code-Private_Repository-6c757d?style=flat-square&logo=github)
+
+* **Overview:** A full-stack, multilingual (**English, French, Arabic**) AI-powered Learning Management & Course Generation platform combining automated syllabus-to-course synthesis (`PDF` / table-of-contents ingestion via `pypdf`) with an embedded **Google Earth Engine (GEE) Remote Sensing Lab**. For any topic, the platform generates structured **summaries, flashcards, auto-graded quizzes, exercises, mind maps, custom prompt-driven study modules**, and **AI presentation slides**, while enabling live **Landsat-8** and **Sentinel-2** multi-band satellite composite exploration (*True Color, False Color, SWIR, Agriculture,* or custom RGB band combinations) for any geocoded location worldwide, backed by a teacher analytics dashboard and approval workflow.
+* **Tech Stack:** Python, Flask, PostgreSQL (SQLAlchemy), Google Earth Engine API (`ee`), Groq LLM API, Hugging Face, `pypdf`, Geopy/Nominatim, Docker, Render.
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/88d68926-2083-456d-9540-a2ac7b3e757d" alt="AI Course Generator Studio Interface" />
+      <p align="center"><sub><i>Multilingual AI Course Generation & Study Modules</i></sub></p>
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/fe33ab88-5a72-4563-a23f-1c45f4e20235" alt="Interactive Quizzes, Flashcards & Mind Maps" />
+      <p align="center"><sub><i>Automated Summaries, Quizzes, Flashcards & Mind Maps</i></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="55%" src="https://github.com/user-attachments/assets/ea9b2b9f-158d-4077-8734-48bcfcf8273a" alt="Google Earth Engine Remote Sensing Lab" />
+      <p align="center"><sub><i>Embedded Google Earth Engine (Landsat-8 / Sentinel-2) Remote Sensing Lab</i></sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 6. 🧠 DadoORange — Personalized AI Student Support System (EdTech)
 [![Repository](https://img.shields.io/badge/Source_Code-DadoORange_EdTech-181717?style=flat-square&logo=github)](https://github.com/hananDARWISHE/site-web-synapse)
 
 * **Overview:** A personalized educational web platform built around the vision *"Every Student is a School"*, integrating an **AI Tutor** with adaptive **smart study scheduling** to deliver individualized academic support and learning pathways.
