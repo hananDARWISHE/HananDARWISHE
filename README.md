@@ -78,17 +78,8 @@
 
 ---
 
-### 4. 🚁 UAV Photogrammetry 3D Positional Error Predictor (RF, ANN & SVR)
-[![Repository](https://img.shields.io/badge/Source_Code-UAV_ML-181717?style=flat-square&logo=github)](https://github.com/hananDARWISHE/UAV)
 
-* **Overview:** A machine-learning web application that trains and benchmarks three multi-output regression architectures — **Random Forest Regressor**, **Artificial Neural Network (MLP)**, and **Support Vector Regression (SVR)** — to predict 3D photogrammetric positioning errors (`Error_X`, `Error_Y`, `Error_Z` in cm) from UAV flight planning parameters (elevation, flight altitude, GSD, speed, nadir angle, front/side overlap, terrain, and land cover).
-* **Tech Stack:** Python, Flask, scikit-learn, Pandas, NumPy, HTML/CSS.
-
-<!-- Drag and drop a screenshot of the UAV app here in the GitHub editor -->
-
----
-
-### 5. 🧠 Synapse — Personalized AI Student Support System (EdTech)
+### 4. 🧠 DadoORange — Personalized AI Student Support System (EdTech)
 [![Repository](https://img.shields.io/badge/Source_Code-Synapse_EdTech-181717?style=flat-square&logo=github)](https://github.com/hananDARWISHE/site-web-synapse)
 
 * **Overview:** A personalized educational web platform built around the vision *"Every Student is a School"*, integrating an **AI Tutor** with adaptive **smart study scheduling** to deliver individualized academic support and learning pathways.
