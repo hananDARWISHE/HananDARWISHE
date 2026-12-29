@@ -16,9 +16,9 @@
 ---
 
 ### 🚀 Research & Engineering Focus
-* **Spatial AI & Conversational GIS:** Architecting multi-agent Large Language Model (LLM) systems tightly coupled with PostgreSQL/PostGIS for schema-agnostic, natural-language geospatial analytics.
-* **Geospatial & Environmental Modeling:** Remote sensing, UAV/Drone photogrammetry & 3D accuracy modeling, urban hydrology, stormwater infiltration feasibility, and flood risk assessment.
-* **AI Agents & EdTech:** Designing domain-grounded AI tutors and interactive learning platforms tailored for higher education in civil engineering, hydrology, and GIScience.
+* **Geospatial & Environmental Modeling:** Remote Sensing, UAV/Drone imagery processing, flood risk modeling, and spatial statistical analysis.
+* **Spatial AI & Conversational GIS:** Building conversational GIS tools and integrating Large Language Models (LLMs) with geospatial databases and spatial analysis pipelines.
+* **AI Agents & EdTech:** Designing and deploying intelligent AI Agents and interactive multi-agent workflows tailored for educational technologies and automated learning platforms.
 
 ---
 
