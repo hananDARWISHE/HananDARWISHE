@@ -32,30 +32,7 @@
 
 ## 🌟 Featured Projects
 
-### 1. 🗺️ Conversational GIS — Multi-Agent LLM Platform for Geospatial Analysis
-[![Live App](https://img.shields.io/badge/Live_Demo-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://conversational-gis-web.onrender.com/)
-[![Repository](https://img.shields.io/badge/Code_%26_Benchmarks-GitHub-181717?style=flat-square&logo=github)](https://github.com/hananDARWISHE/Conversational-GIS-Supplementary)
-
-* **Overview:** A web-native, multi-tenant Conversational GIS platform powered by a cooperative **seven-agent LLM pipeline** (*Dispatcher, Clarification, Spatial, Statistical, Route, Heatmap Planners,* and *Semantic Analyst*) strictly decoupling natural-language reasoning from deterministic PostGIS execution inside a hardened read-only sandbox. Supports dynamic schema & UTM projection inference on user-uploaded GeoJSON, Zipped Shapefile, and CSV layers.
-* **Key Highlights:** Achieved **91.93%** mean accuracy across 384 repeat benchmark runs (`96.67% vs. 73.33%` over a monolithic single-agent baseline, McNemar's `p = 0.0156`), plus live external validation on international **GeoAnalystBench** vector workflows.
-* **Tech Stack:** Python, Flask, PostgreSQL/PostGIS, SQLAlchemy/GeoAlchemy2, GeoPandas, Leaflet.js, Chart.js, OSRM, Docker, Groq (GPT-OSS-120B).
-
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://github.com/user-attachments/assets/bb70be7d-66fe-4681-b033-4c5de6aa31ce" alt="Conversational GIS Multi-Agent Outputs" />
-      <p align="center"><sub><i>Multi-criteria suitability, statistical dashboards, density heatmaps & OSRM routing</i></sub></p>
-    </td>
-    <td width="50%">
-      <img src="https://github.com/user-attachments/assets/412e80b4-8a4a-41a4-b445-cfafbdcd52ea" alt="GeoAnalystBench External Validation" />
-      <p align="center"><sub><i>Zero-shot generalization across international GeoAnalystBench vector datasets</i></sub></p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 2. 🌊 ETAGEP — Digital Twin & AI Hydrodynamic Decision-Support Platform (LGCgE / MEL)
+### 1. 🌊 ETAGEP — Digital Twin & AI Hydrodynamic Decision-Support Platform (LGCgE / MEL)
 [![Live App](https://img.shields.io/badge/Live_Demo-Explore_ETAGEP-00A8E8?style=flat-square&logo=render&logoColor=white)](https://etagep.onrender.com/)
 ![Private Repo](https://img.shields.io/badge/Research_Code-Private_Repository-6c757d?style=flat-square&logo=github)
 
@@ -77,7 +54,7 @@
 
 ---
 
-### 3. 🌧️ GeoPluviale IA — Rainwater Infiltration Feasibility & Spatial AI
+### 2. 🌧️ GeoPluviale IA — Rainwater Infiltration Feasibility & Spatial AI
 [![Live App](https://img.shields.io/badge/Live_Demo-Explore_GeoPluviale_IA-0077B5?style=flat-square&logo=render&logoColor=white)](https://geopluviale-ia.onrender.com/)
 ![Private Repo](https://img.shields.io/badge/Research_Code-Private_Repository-6c757d?style=flat-square&logo=github)
 
@@ -92,7 +69,7 @@
 
 ---
 
-### 4. 💧 HydroMaster — AI-Powered Hydrology Course & HEC-HMS Lab (University of Lille)
+### 3. 💧 HydroMaster — AI-Powered Hydrology Course & HEC-HMS Lab (University of Lille)
 [![Live App](https://img.shields.io/badge/Live_Platform-HydroMaster_Univ_Lille-46E3B7?style=flat-square&logo=render&logoColor=black)](https://hydrologie.onrender.com/)
 [![Course Platform](https://img.shields.io/badge/Source_Code-Hydrologie-181717?style=flat-square&logo=github)](https://github.com/hananDARWISHE/Hydrologie)
 [![HEC-HMS Lab](https://img.shields.io/badge/Practical_Evaluation-HEC--HMS_Quiz-28A745?style=flat-square&logo=github)](https://github.com/hananDARWISHE/Quiz)
@@ -115,7 +92,7 @@
 
 ---
 
-### 5. 🎓 AI Course Generator & Google Earth Engine Learning Studio
+### 4. 🎓 AI Course Generator & Google Earth Engine Learning Studio
 [![Live App](https://img.shields.io/badge/Live_Platform-Course_AI_Studio-7C3AED?style=flat-square&logo=render&logoColor=white)](https://course-ai-generation.onrender.com/)
 ![Private Repo](https://img.shields.io/badge/Research_Code-Private_Repository-6c757d?style=flat-square&logo=github)
 
@@ -143,7 +120,7 @@
 
 ---
 
-### 6. 🧠 DadoORange — Personalized AI Student Support System (EdTech)
+### 5. 🧠 DadoORange — Personalized AI Student Support System (EdTech)
 [![Repository](https://img.shields.io/badge/Source_Code-DadoORange_EdTech-181717?style=flat-square&logo=github)](https://github.com/hananDARWISHE/site-web-synapse)
 
 * **Overview:** A personalized educational web platform built around the vision *"Every Student is a School"*, integrating an **AI Tutor** with adaptive **smart study scheduling** to deliver individualized academic support and learning pathways.
